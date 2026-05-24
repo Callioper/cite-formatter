@@ -1,0 +1,20 @@
+{
+  "name": "cite-formatter",
+  "version": "1.0.0",
+  "description": "按 CNU《外国文学评论》注释体例（2024修订版）规范学术文献脚注与参考文献，支持中英文文献，连接 Zotero MCP 获取精确元数据。",
+  "author": "Callioper",
+  "skills": [
+    "skills/cite-formatter"
+  ],
+  "requirements": {
+    "mcp": [
+      {
+        "name": "zotero-mcp",
+        "description": "Zotero 本地 MCP 服务器，用于查询文献元数据",
+        "transport": "http",
+        "url": "http://127.0.0.1:23120/mcp",
+        "optional": true
+      }
+    ]
+  }
+}
